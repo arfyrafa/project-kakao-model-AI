@@ -1,0 +1,59 @@
+# ============================================
+# Dataset - terlalu besar untuk GitHub
+# ============================================
+train/
+cacao_diseases/
+
+# ============================================
+# Model files - file besar (H5, Keras, TFLite)
+# ============================================
+*.h5
+*.keras
+*.tflite
+
+# ============================================
+# APK - di repo GitHub terpisah
+# ============================================
+APK Kakao/
+
+# ============================================
+# Python
+# ============================================
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+build/
+*.egg
+.venv/
+venv/
+env/
+
+# ============================================
+# Jupyter Notebook checkpoints
+# ============================================
+.ipynb_checkpoints/
+
+# ============================================
+# IDE / Editor
+# ============================================
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+
+# ============================================
+# Benchmark results (opsional - hapus jika mau include)
+# ============================================
+# benchmark_results.csv
+# benchmark_results.json
+
+# ============================================
+# OS generated files
+# ============================================
+desktop.ini
+ehthumbs.db
